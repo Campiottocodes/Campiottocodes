@@ -1,70 +1,18 @@
-# Olá, eu sou Vinícius Campiotto
+# Vinícius Campiotto
 
-Estagiário de Suporte Técnico | Focado em Linux, Troubleshooting e evolução para Cibersegurança
+**Estagiário de Suporte Técnico | Linux, redes e VoIP**
 
----
+Atuo no suporte a ambientes corporativos: acompanho chamados, analiso logs e capturas de rede e documento o que os testes mostram. Curso Ciência da Computação e estou direcionando essa base de investigação para infraestrutura, NOC e segurança defensiva (SOC e Threat Intelligence).
 
-## Sobre mim
+## Por onde começar
 
-Hoje atuo diretamente com suporte técnico, lidando com problemas reais de ambiente, conectividade e sistemas.
+**[Troubleshooting Linux](https://github.com/Campiottocodes/troubleshooting-linux)**  
+Portfólio de diagnóstico técnico. Comece pelos casos de sincronização de horário (NTP) para ver como organizo sintomas, testes e evidências.
 
-Meu foco não é só aprender tecnologia — é **entender, diagnosticar e resolver problemas**.
+## O que uso no suporte
 
-Estou construindo meu portfólio baseado em:
-- troubleshooting prático
-- análise de falhas reais
-- documentação técnica clara e objetiva
+- **Linux:** acesso via SSH, análise de logs e verificação de serviços.
+- **Redes e VoIP:** testes de conectividade e DNS, análise de sinalização SIP e tráfego RTP com sngrep, tcpdump e Wireshark.
+- **Documentação:** registro de testes, resultados e próximos passos para que outra pessoa consiga retomar o chamado.
 
-Meu objetivo é evoluir para áreas como **NOC/SOC**, me tornando um profissional capaz de analisar ambientes, identificar falhas rapidamente e atuar com segurança e confiabilidade.
-
----
-
-## O que você vai encontrar aqui
-
-Este GitHub não é apenas um repositório de código.
-
-É um registro da minha evolução técnica.
-
-Aqui você vai ver:
-
-- 🔧 Casos reais de troubleshooting (Linux, rede, serviços)
-- 🧠 Raciocínio técnico passo a passo
-- 📄 Documentações no padrão profissional (como em ambiente corporativo)
-- 🧪 Laboratórios práticos simulando cenários reais
-- 🚩 Writeups de CTF (OverTheWire, Bandit e outros)
-
----
-
-## Foco atual
-
-- Troubleshooting em Linux
-- Redes e análise de conectividade
-- Diagnóstico de falhas (serviços, portas, NTP, etc)
-- Documentação técnica profissional
-- Fundamentos de Cibersegurança (Blue Team)
-
----
-
-## Próximos passos
-
-- Estruturar playbooks de troubleshooting
-- Criar ambiente de laboratório (Wazuh, monitoramento, logs)
-- Evoluir para análise de eventos e segurança (SOC)
-- Expandir writeups de CTF com foco em raciocínio técnico
-
----
-
-## Stack e ferramentas
-
-- Linux (Ubuntu / ambientes de servidor)
-- Bash
-- Redes (TCP/IP, DNS, portas, diagnóstico)
-- Git & GitHub
-- Ferramentas de troubleshooting (ping, traceroute, nmap, etc)
-
----
-
-## Contato
-
-- LinkedIn:  
-  https://www.linkedin.com/in/vinicius-campiotto-421233250
+[LinkedIn](https://www.linkedin.com/in/vinicius-campiotto-421233250/)
